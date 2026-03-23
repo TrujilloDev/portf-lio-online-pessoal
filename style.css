@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    background: #121212;
+    color: white;
+}
+
+/* HEADER */
+header {
+    background: #1f1f1f;
+    text-align: center;
+    padding: 20px;
+}
+
+/* NAV */
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    background: #333;
+}
+
+nav ul li {
+    margin: 10px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+/* FOTO */
+.foto {
+    width: 150px;
+    border-radius: 50%;
+    margin: 20px 0;
+    border: 3px solid #00bcd4;
+}
+
+/* SECTIONS */
+section {
+    padding: 40px;
+    text-align: center;
+}
+
+/* LINKS */
+a {
+    color: #00bcd4;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #ffffff;
+}
+
+/* CARDS */
+.card {
+    background: #1f1f1f;
+    margin: 20px auto;
+    padding: 20px;
+    width: 300px;
+    border-radius: 10px;
+
+    /* animação inicial */
+    opacity: 0;
+    transform: translateY(50px);
+    transition: transform 0.3s, box-shadow 0.3s, opacity 0.5s;
+}
+
+/* HOVER */
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+/* BOTÃO */
+button {
+    padding: 10px;
+    border: none;
+    background: #00bcd4;
+    color: white;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #1f1f1f;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    section {
+        padding: 20px;
+    }
+}
